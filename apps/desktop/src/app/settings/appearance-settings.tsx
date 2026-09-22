@@ -773,7 +773,7 @@ export function AppearanceSettings({ subpage }: AppearanceSettingsProps = {}) {
               <MinimizeToTraySetting />
             </div>
           )}
-          <ListRow
+          {show('general') && <ListRow
             action={
               <SegmentedControl
                 onChange={id => {
@@ -788,8 +788,9 @@ export function AppearanceSettings({ subpage }: AppearanceSettingsProps = {}) {
               />
             }
             description={a.effectsDesc}
+            id={settingElementId(ids.reducedEffects)}
             title={a.effectsTitle}
-          />
+          />}
 
           {/* Linux has neither half of this setting (see TRANSLUCENCY_SUPPORTED),
               so the row is absent there rather than offering a dead lever. */}

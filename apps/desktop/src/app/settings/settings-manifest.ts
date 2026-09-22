@@ -59,6 +59,7 @@ export const SETTINGS_MANIFEST = {
       copy: t => ({ label: t.language.label, description: t.language.description })
     },
     introSplash: appearanceSetting('general', ['splash', 'wordmark', 'empty chat', 'new chat'], 'introSplash'),
+    reducedEffects: appearanceSetting('general', ['motion', 'animation', 'effects', 'gpu', 'reduced'], 'effects'),
     resumeLastSession: appearanceSetting(
       'general',
       ['resume', 'reopen', 'launch', 'startup', 'last chat', 'session'],
